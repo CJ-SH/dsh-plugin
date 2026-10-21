@@ -8,8 +8,8 @@
 
 <!-- @@@auto:current-status -->
 - **Active File**: `journal-1.md`
-- **Total Sessions**: 13
-- **Last Active**: 2026-10-19
+- **Total Sessions**: 14
+- **Last Active**: 2026-10-21
 <!-- @@@/auto:current-status -->
 
 ---
@@ -19,7 +19,7 @@
 <!-- @@@auto:active-documents -->
 | File | Lines | Status |
 |------|-------|--------|
-| `journal-1.md` | ~449 | Active |
+| `journal-1.md` | ~473 | Active |
 <!-- @@@/auto:active-documents -->
 
 ---
@@ -29,6 +29,7 @@
 <!-- @@@auto:session-history -->
 | # | Date | Title | Commits | Branch |
 |---|------|-------|---------|--------|
+| 14 | 2026-10-21 | ollama-usage 上游契约变更修复与 v0.2.1 发版 | `457f9a8`, `aa6c17a` | `master` |
 | 13 | 2026-10-19 | ptc-bash 0.2.1 适配与持久 bash 执行器 | `7ec68b5` | `master` |
 | 12 | 2026-10-19 | DSH web provider 残留配置诊断与修复 | - | `master` |
 | 11 | 2026-09-30 | 5 个插件中英双语 README + docs/ 技术笔记；统一发版 v0.2.0 | `c437da4`, `76a595d` | `master` |

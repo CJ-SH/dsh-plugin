@@ -447,3 +447,27 @@ dsh 升到 0.1.6-alpha.2 后 ptc-bash 预设挂载失败：引擎包 dsh-workflo
 ### Status
 
 [OK] **Completed**
+
+
+## Session 14: ollama-usage 上游契约变更修复与 v0.2.1 发版
+<!-- trellis-session: v=2 fp=34f176662bc4a68d -->
+
+**Date**: 2026-10-21
+**Task**: ollama-usage 上游契约变更修复与 v0.2.1 发版
+**Package**: dsh-plugin-ollama-usage
+**Branch**: `master`
+
+### Summary
+
+上游 2026-10 把 /api/usage 的 limits 配额字段换成逐日桶，插件解码失配后静默，胶囊与 hero 行消失一个月。改为 GET /api/balance 取数（legacy remaining_percent 反演为已用、credit 额度制映射为 monthly 窗口），重置时间改用绝对时刻，新增 unrecognised 状态让 200 解不出不再静默，移除官方已无的按模型明细。自检 140 条含反假绿断言，真机联调通过；子模块 40155c9（修复）+ 684e2b5（v0.2.1 版本提交），tag v0.2.1 与 Release 已发布并完成三向核对。
+
+### Git Commits
+
+| Hash | Message |
+|------|---------|
+| `457f9a8` | chore(ollama-usage): 子模块指针指向 /api/balance 修复提交 |
+| `aa6c17a` | chore(release): ollama-usage v0.2.1（子模块指针） |
+
+### Status
+
+[OK] **Completed**
