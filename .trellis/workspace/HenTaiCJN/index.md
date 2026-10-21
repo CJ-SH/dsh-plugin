@@ -8,7 +8,7 @@
 
 <!-- @@@auto:current-status -->
 - **Active File**: `journal-1.md`
-- **Total Sessions**: 14
+- **Total Sessions**: 15
 - **Last Active**: 2026-10-21
 <!-- @@@/auto:current-status -->
 
@@ -19,7 +19,7 @@
 <!-- @@@auto:active-documents -->
 | File | Lines | Status |
 |------|-------|--------|
-| `journal-1.md` | ~473 | Active |
+| `journal-1.md` | ~496 | Active |
 <!-- @@@/auto:active-documents -->
 
 ---
@@ -29,6 +29,7 @@
 <!-- @@@auto:session-history -->
 | # | Date | Title | Commits | Branch |
 |---|------|-------|---------|--------|
+| 15 | 2026-10-21 | ptc-bash 对齐上游 0.2.1-rc.2 行表并发版 | `b664633` | `master` |
 | 14 | 2026-10-21 | ollama-usage 上游契约变更修复与 v0.2.1 发版 | `457f9a8`, `aa6c17a` | `master` |
 | 13 | 2026-10-19 | ptc-bash 0.2.1 适配与持久 bash 执行器 | `7ec68b5` | `master` |
 | 12 | 2026-10-19 | DSH web provider 残留配置诊断与修复 | - | `master` |

@@ -471,3 +471,26 @@ dsh 升到 0.1.6-alpha.2 后 ptc-bash 预设挂载失败：引擎包 dsh-workflo
 ### Status
 
 [OK] **Completed**
+
+
+## Session 15: ptc-bash 对齐上游 0.2.1-rc.2 行表并发版
+<!-- trellis-session: v=2 fp=07bfe33f57bb2443 -->
+
+**Date**: 2026-10-21
+**Task**: ptc-bash 对齐上游 0.2.1-rc.2 行表并发版
+**Package**: dsh-plugin-ptc-bash
+**Branch**: `master`
+
+### Summary
+
+预设行表与装机 ptc 对齐：吸收 time-context / tool-schedule / tool-plugin-market，删除上游已移除的 tool-ralph / subagent-codex / subagent-claude-code，同步 plan-mode 文案并去掉已失效的 backgroundMode；roster 与组合断言同步，flatten 与上游零行差异、npm test 70/70。版本保持 0.2.1：子模块提交 2777e62，v0.2.1 tag 移动到该提交并更新同名 GitHub Release；父仓库指针 b664633。
+
+### Git Commits
+
+| Hash | Message |
+|------|---------|
+| `b664633` | chore(release): ptc-bash v0.2.1 行表对齐（子模块指针） |
+
+### Status
+
+[OK] **Completed**
