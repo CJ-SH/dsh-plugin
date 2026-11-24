@@ -494,3 +494,26 @@ dsh 升到 0.1.6-alpha.2 后 ptc-bash 预设挂载失败：引擎包 dsh-workflo
 ### Status
 
 [OK] **Completed**
+
+
+## Session 16: ptc-bash 适配 dsh 0.2.2 + 修复旧会话消失
+<!-- trellis-session: v=2 fp=eecc0da34aca0667 -->
+
+**Date**: 2026-11-24
+**Task**: ptc-bash 适配 dsh 0.2.2 + 修复旧会话消失
+**Package**: dsh-plugin-ollama-usage
+**Branch**: `master`
+
+### Summary
+
+dsh 0.2.2 升级后旧会话点击即消失：定位为 ptc-bash 预设残留 @deepseek-ai/dsh-tool-subagent-control/list-agents 子路径行（0.2.2 已并入主入口），整份预设组合失败导致 resume 报 never started，UI 表现为标题回落 session-<uuid>、侧栏行消失。修复：删该行与 tool-presentation，补 tool-executor-ptc/tool-office 及 tool-fs.applyPatch、tool-subagent-control.interrupt，modelSelectionSettings→modelSelection+modelDiscovery；composition-health 门禁改为解析完整 specifier 并新增回归用例；npm test 70/70。运行期验证：此前必现的两条会话标题与侧栏行恢复正常，另抽查 ecms-backend、dsh/any 各一条通过。清理 ~/.dsh/.agent-presets/ptc-bash 遗留副本（备份到 backups/）。发版：子模块 891a9c3 + tag v0.2.2 + GitHub Release，父仓库指针 e2edf7b。遗留：~/.dsh/.agent-presets/liangshen 同样属遗留副本未动；发版用 PAT 已在会话中明文出现，建议吊销。
+
+### Git Commits
+
+| Hash | Message |
+|------|---------|
+| `e2edf7b` | chore(release): ptc-bash v0.2.2（子模块指针） |
+
+### Status
+
+[OK] **Completed**
