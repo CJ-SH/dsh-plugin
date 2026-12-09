@@ -8,8 +8,8 @@
 
 <!-- @@@auto:current-status -->
 - **Active File**: `journal-1.md`
-- **Total Sessions**: 16
-- **Last Active**: 2026-11-24
+- **Total Sessions**: 17
+- **Last Active**: 2026-12-09
 <!-- @@@/auto:current-status -->
 
 ---
@@ -19,7 +19,7 @@
 <!-- @@@auto:active-documents -->
 | File | Lines | Status |
 |------|-------|--------|
-| `journal-1.md` | ~519 | Active |
+| `journal-1.md` | ~542 | Active |
 <!-- @@@/auto:active-documents -->
 
 ---
@@ -29,6 +29,7 @@
 <!-- @@@auto:session-history -->
 | # | Date | Title | Commits | Branch |
 |---|------|-------|---------|--------|
+| 17 | 2026-12-09 | 修复 statusline 下拉菜单被 dsh 0.2.2 裁剪 + v0.3.1 发版 | `4787a92` | `master` |
 | 16 | 2026-11-24 | ptc-bash 适配 dsh 0.2.2 + 修复旧会话消失 | `e2edf7b` | `master` |
 | 15 | 2026-10-21 | ptc-bash 对齐上游 0.2.1-rc.2 行表并发版 | `b664633` | `master` |
 | 14 | 2026-10-21 | ollama-usage 上游契约变更修复与 v0.2.1 发版 | `457f9a8`, `aa6c17a` | `master` |

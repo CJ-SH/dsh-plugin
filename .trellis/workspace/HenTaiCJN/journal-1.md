@@ -517,3 +517,26 @@ dsh 0.2.2 升级后旧会话点击即消失：定位为 ptc-bash 预设残留 @d
 ### Status
 
 [OK] **Completed**
+
+
+## Session 17: 修复 statusline 下拉菜单被 dsh 0.2.2 裁剪 + v0.3.1 发版
+<!-- trellis-session: v=2 fp=dc96f126513b7b62 -->
+
+**Date**: 2026-12-09
+**Task**: 修复 statusline 下拉菜单被 dsh 0.2.2 裁剪 + v0.3.1 发版
+**Package**: dsh-plugin-ollama-usage
+**Branch**: `master`
+
+### Summary
+
+dsh 0.2.2 升级后会话头部药丸在、点开的下拉菜单却不显示：定位为 .titleCluster{overflow:clip;mask-image} 裁掉了树内 position:absolute 的菜单（z-index 无效），座位契约本身写明 overlays must portal。修复：菜单改 createPortal(menu, document.body) + 实测 position:fixed 坐标（下方不足 240px 向上弹、水平与高度按视口夹取、打开期监听 scroll/resize 重定位、关闭判定同时看药丸与菜单）；portal 后菜单不再继承药丸的 12px/18px，字号钉在菜单规则上。测试：三个 harness 补 react-dom / document.body / 可量测节点 / 视口尺寸，新增 portal 容器、上下两种 placement、监听 0→2→0、fixed 定位与字号断言，四套 84/76/98/24 共 282 条全绿；实机 dsh 0.2.2-rc.5 GUI 复核两个座位并留修复前后截图。发版：子模块 912d493 + ba5e888、tag v0.3.1、GitHub Release，父仓库指针 4787a92。遗留：发版用 PAT 已在会话中明文出现需吊销；AGENTS.md 的既有改动与 .idea/ 未纳入本任务；本次备份目录 backups/trellis-statusline-20261125 已按要求删除。
+
+### Git Commits
+
+| Hash | Message |
+|------|---------|
+| `4787a92` | chore(release): trellis-statusline v0.3.1（子模块指针） |
+
+### Status
+
+[OK] **Completed**
