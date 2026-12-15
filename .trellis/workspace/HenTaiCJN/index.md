@@ -8,8 +8,8 @@
 
 <!-- @@@auto:current-status -->
 - **Active File**: `journal-1.md`
-- **Total Sessions**: 17
-- **Last Active**: 2026-12-09
+- **Total Sessions**: 18
+- **Last Active**: 2026-12-15
 <!-- @@@/auto:current-status -->
 
 ---
@@ -19,7 +19,7 @@
 <!-- @@@auto:active-documents -->
 | File | Lines | Status |
 |------|-------|--------|
-| `journal-1.md` | ~542 | Active |
+| `journal-1.md` | ~578 | Active |
 <!-- @@@/auto:active-documents -->
 
 ---
@@ -29,6 +29,7 @@
 <!-- @@@auto:session-history -->
 | # | Date | Title | Commits | Branch |
 |---|------|-------|---------|--------|
+| 18 | 2026-12-15 | dsh 0.3.0-rc.2 插件兼容升级与发版 | `529bc2a` | `master` |
 | 17 | 2026-12-09 | 修复 statusline 下拉菜单被 dsh 0.2.2 裁剪 + v0.3.1 发版 | `4787a92` | `master` |
 | 16 | 2026-11-24 | ptc-bash 适配 dsh 0.2.2 + 修复旧会话消失 | `e2edf7b` | `master` |
 | 15 | 2026-10-21 | ptc-bash 对齐上游 0.2.1-rc.2 行表并发版 | `b664633` | `master` |

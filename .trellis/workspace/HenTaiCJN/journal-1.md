@@ -540,3 +540,39 @@ dsh 0.2.2 升级后会话头部药丸在、点开的下拉菜单却不显示：�
 ### Status
 
 [OK] **Completed**
+
+
+## Session 18: dsh 0.3.0-rc.2 插件兼容升级与发版
+<!-- trellis-session: v=2 fp=3ab8c3b1f6b22ccc -->
+
+**Date**: 2026-12-15
+**Task**: dsh 0.3.0-rc.2 插件兼容升级与发版
+**Package**: dsh-plugin-ollama-usage
+**Branch**: `master`
+
+### Summary
+
+4 个插件适配 DSH 0.3.0-rc.2 并发布 v0.3.x：版本声明（engines.dsh/peer）、路由准入迁移（auth + peer owner）、ptc-bash 预置行表对齐、suite async 预设名册；web-search 冻结。
+
+### Main Changes
+
+- engines.dsh 与 @deepseek-ai/dsh peer 统一到 ^0.3.0-rc.2；版本 0.3.x（ollama 0.3.0 / suite 0.3.0 / trellis 0.3.2 / ptc-bash 0.3.0）
+- 路由从已删除的 connection.requestRejection 迁到 webServer auth:'required' + handler peer owner 校验（403）
+- ptc-bash 预置行表对齐 0.3.0-rc.2 上游：tool-registry-ptc、tool-document、skill-filesystem.customSkillDirs、tool-plugin-manager 条件禁用、tool-fs 去 applyPatch；测试 YAML 方言改 parseEntryYaml
+- suite presetStatus/buildStatus 改 async 并 await agentPresets.list()
+- 发版：4 个仓库各 2 笔提交 + 注释 tag + GitHub Release；父仓库更新子模块指针与任务记录；web-search 未动
+
+### Git Commits
+
+| Hash | Message |
+|------|---------|
+| `529bc2a` | chore(submodules): dsh 0.3.0-rc.2 插件兼容升级（子模块指针 + 任务记录） |
+
+### Testing
+
+- [OK] ollama 142 / suite 70 / trellis 282 / ptc-bash 70 断言全绿；compat-check 4 个 COMPATIBLE；preset-diff 无差异
+- [OK] 重启 dsh 后真机验证通过（用户确认）
+
+### Status
+
+[OK] **Completed**
